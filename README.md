@@ -76,6 +76,7 @@ including different user roles and student grade management.
 ## 📫 Contact
 
 - GitHub: [@LRCabral](https://github.com/LRCabral)
+- LinkedIn: [Rodolfo Cabral](https://www.linkedin.com/in/luiz-rodolfo-cabral/)
 
 ---
 
