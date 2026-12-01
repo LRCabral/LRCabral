@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.gif" width="100%" alt="Banner synthwave com um pôr do sol neon sobre uma paisagem digital" />
+  <img src="./GIF-banner.gif" width="100%" alt="Banner synthwave com um pôr do sol neon sobre uma paisagem digital" />
 </div>
 
 <br>
