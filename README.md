@@ -77,6 +77,7 @@ Ferramentas que utilizo nos estudos e projetos:
 
 - Desenvolvimento de Software | Software Development
 - Cibersegurança | Cybersecurity
+- Desenvolvimendo de Jogos | Game Development
 - Machine Learning
 
 <img src="https://img.shields.io/badge/-1e4e5f?style=flat-square" width="100%" height="3" alt="Divisor azul petróleo" />
