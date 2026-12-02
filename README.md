@@ -35,15 +35,15 @@
 ## 👨‍💻 Sobre mim | About Me
 
 - 🎓 Estudante de Ciência da Computação na CESAR School.  
-  <sub>Computer Science student at CESAR School.</sub>
+      <sub>Computer Science student at CESAR School.</sub>
 - 💡 Tenho interesse em tecnologia, inovação e desenvolvimento de software.  
-  <sub>Interested in technology, innovation, and software development.</sub>
+      <sub>Interested in technology, innovation, and software development.</sub>
 - 🌱 Atualmente estou aprendendo e praticando Python, JavaScript, HTML e CSS.  
-  <sub>Currently learning and practicing Python, JavaScript, HTML, and CSS.</sub>
+      <sub>Currently learning and practicing Python, JavaScript, HTML, and CSS.</sub>
 - 🔍 Explorando diferentes áreas da Computação para descobrir onde desejo me especializar.  
-  <sub>Exploring different areas of Computer Science to discover where I would like to specialize.</sub>
+      <sub>Exploring different areas of Computer Science to discover where I would like to specialize.</sub>
 - 🚀 Gosto de transformar curiosidade em aprendizado e ideias em projetos.  
-  <sub>I enjoy turning curiosity into learning and ideas into projects.</sub>
+      <sub>I enjoy turning curiosity into learning and ideas into projects.</sub>
 
 <img src="https://img.shields.io/badge/-1b4965?style=flat-square" width="100%" height="3" alt="Divisor azul" />
 
