@@ -148,17 +148,19 @@ Sistema acadêmico desenvolvido em Python para uma escola fictícia, com funcion
 Estou aberto a conversas, colaboração em projetos e novas oportunidades de aprendizado na área de tecnologia.  
 <sub>I'm open to conversations, project collaboration, and new learning opportunities in technology.</sub>
 
-<p>
-  <a href="https://github.com/LRCabral" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-1e4e5f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://lrcabral.github.io/Portfolio-Pessoal/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/luiz-rodolfo-cabral/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-1b4965?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+<div aling="center">
+  <p>
+    <a href="https://github.com/LRCabral" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/GitHub-1e4e5f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <a href="https://lrcabral.github.io/Portfolio-Pessoal/" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/Portfolio-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/luiz-rodolfo-cabral/" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/LinkedIn-1b4965?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+  </p>
+</div>
 
 <div align="center">
   <img src="https://img.shields.io/badge/-1e4e5f?style=flat-square" width="100%" height="3" alt="Divisor azul petróleo" />
