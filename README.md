@@ -18,9 +18,6 @@
         <a href="https://www.linkedin.com/in/luiz-rodolfo-cabral/" target="_blank" rel="noopener noreferrer">
           <img src="https://img.shields.io/badge/LinkedIn-1b4965?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
         </a>
-        <a href="https://lrcabral.github.io/Portfolio-Pessoal/" target="_blank" rel="noopener noreferrer">
-          <img src="https://img.shields.io/badge/Portfolio-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-        </a>
         <a href="https://github.com/LRCabral" target="_blank" rel="noopener noreferrer">
           <img src="https://img.shields.io/badge/GitHub-1e4e5f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
         </a>
@@ -152,9 +149,6 @@ Estou aberto a conversas, colaboração em projetos e novas oportunidades de apr
   <p>
     <a href="https://github.com/LRCabral" target="_blank" rel="noopener noreferrer">
       <img src="https://img.shields.io/badge/GitHub-1e4e5f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-    <a href="https://lrcabral.github.io/Portfolio-Pessoal/" target="_blank" rel="noopener noreferrer">
-      <img src="https://img.shields.io/badge/Portfolio-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
     </a>
     <a href="https://www.linkedin.com/in/luiz-rodolfo-cabral/" target="_blank" rel="noopener noreferrer">
       <img src="https://img.shields.io/badge/LinkedIn-1b4965?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
